@@ -1,0 +1,118 @@
+{% load static %}
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <title>Spam Detection System</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <link rel="stylesheet" href="{% static 'css/style.css' %}" />
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <div class="container d-flex justify-content-between align-items-center">
+
+    <div class="brand">
+      🤖 <b>Spam Detector</b>
+    </div>
+
+    <div class="nav-links">
+      <a href="{% url 'home' %}">Home</a>
+      <a href="{% url 'checker' %}">Checker</a>
+    </div>
+
+  </div>
+</nav>
+
+<!-- HERO SECTION -->
+<section class="hero-section">
+
+  <div class="container hero-grid">
+
+    <!-- LEFT CONTENT -->
+    <div class="hero-text">
+
+      <h1>
+       <span>Spam Detection System</span>
+      </h1>
+
+      <p class="subtext">
+        <b>Statistical Machine Learning Methods</b>
+        to detect whether an email, SMS, or link is spam or not in real-time.
+      </p>
+
+      <p class="subtext">
+        Our system analyzes <b>patterns, keywords, probability scores and text behavior</b>
+        to classify messages with high accuracy.
+      </p>
+
+      <a href="{% url 'checker' %}" class="primary-btn">
+        🚀 Try Spam Checker
+      </a>
+
+      <!-- FEATURES -->
+      <div class="feature-row">
+
+        <div class="feature-card">📧 Email Analysis</div>
+        <div class="feature-card">💬 SMS Detection</div>
+        <div class="feature-card">🔗 Link Scanner</div>
+        
+
+      </div>
+
+    </div>
+
+    <!-- RIGHT VISUAL -->
+    
+
+  </div>
+
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="how-section">
+
+  <div class="container">
+
+    <h2>How It Works</h2>
+
+    <div class="steps">
+
+      <div class="step">
+        <h3>1</h3>
+        <p>User inputs email / SMS / link</p>
+      </div>
+
+      <div class="step">
+        <h3>2</h3>
+        <p>Text is processed using ML statistical model</p>
+      </div>
+
+      <div class="step">
+        <h3>3</h3>
+        <p>System calculates spam probability score</p>
+      </div>
+
+      <div class="step">
+        <h3>4</h3>
+        <p>Final prediction shown with confidence level</p>
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>Spam Detection System Developed By Vanshika Bhalla</p>
+</footer>
+
+</body>
+</html>
