@@ -1,6 +1,7 @@
 import pickle
 import os
 from django.shortcuts import render
+from home.utils import clean_text
 
 BASE_DIR = os.path.dirname(os.path.dirname(__file__))
 
@@ -32,7 +33,7 @@ def checker(request):
         else:
             try:
                 # transform text
-                data = vectorizer.transform([message_text])
+                data = vectorizer.transform([clean_text(message_text)])
 
                 # prediction
                 prediction = model.predict(data)[0]
