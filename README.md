@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Spam Detection System
 
 A Django web app that classifies a message as **Spam** or **Not Spam** and shows the probability.
@@ -39,3 +40,25 @@ To retrain the model: `python home/ml_model.py`
 ## Future Work
 - Add SMS spam detection by training on SMS data
 - Add link / phishing detection using URL features
+=======
+# Spam_detection_system
+Spam Detection System using Django, Python, and Machine Learning for detecting spam sms, emails, and suspicious URLs.
+
+## 📌 Features
+- Detect spam messages
+- Analyze suspicious links
+- Check email content
+- User-friendly interface
+- Fast prediction system
+
+## 🛠️ Technologies Used
+- Python
+- Django
+- HTML
+- CSS
+- JavaScript
+- Machine Learning
+  
+  ## ▶️ Run Project
+python manage.py runserver
+>>>>>>> 0510555bd10670268a26755e1af46783eb122f79
